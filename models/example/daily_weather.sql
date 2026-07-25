@@ -29,4 +29,4 @@ daily_weather_Agg as
 )
 
 -- Main Select
-SELECT * FROM daily_weather_Agg 
+SELECT * FROM daily_weather_Agg  
