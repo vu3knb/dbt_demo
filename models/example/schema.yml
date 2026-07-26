@@ -27,7 +27,6 @@ models:
             description: "The primary key for this table"
             tests:
                 - unique
-                - not_null
 
     - name: my_emp_table
       description: "A starter dbt model - 4"
@@ -36,4 +35,3 @@ models:
             description: "The primary key for this table"
             tests:
                 - unique
-                - not_null

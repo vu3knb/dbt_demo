@@ -16,9 +16,6 @@ with source_data as (
     select 2 as id
     union all 
     select 3 as id
-    UNION ALL
-    select null as id
-
 )
 
 select *
